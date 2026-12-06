@@ -1,41 +1,41 @@
 {
   "android": {
-    "version": "0.21",
-    "version_code": 21,
-    "tag": "android-v0.21",
-    "notes": "اصلاح چیدمان داشبورد و اطلاعات حساب، حذف منوی بالا و نمایش واضح سرعت لحظه‌ای دانلود و آپلود",
+    "version": "0.22",
+    "version_code": 22,
+    "tag": "android-v0.22",
+    "notes": "نمایش درست تعداد دستگاه نامحدود برای پلن‌های حجمی بدون انقضا",
     "downloads": [
       {
-        "file": "NovixVPN-0.21-arm64-v8a.apk",
+        "file": "NovixVPN-0.22-arm64-v8a.apk",
         "size": 41129939,
-        "sha256": "ac6da7075c8230f591fd7fd493b25fa5483beda2d1c0011764970c9ddc6b8872",
-        "url": "https://github.com/ali-taj/NovixVPN/releases/download/android-v0.21/NovixVPN-0.21-arm64-v8a.apk"
+        "sha256": "e43c253f4f727ce9de4473a14291988c8acc329614d9ec236de600b89c646966",
+        "url": "https://github.com/ali-taj/NovixVPN/releases/download/android-v0.22/NovixVPN-0.22-arm64-v8a.apk"
       },
       {
-        "file": "NovixVPN-0.21-armeabi-v7a.apk",
+        "file": "NovixVPN-0.22-armeabi-v7a.apk",
         "size": 41469915,
-        "sha256": "db62c521ddc03d5a207ddf57f17b86f9a895f06dadea19ebf7306fea611561f8",
-        "url": "https://github.com/ali-taj/NovixVPN/releases/download/android-v0.21/NovixVPN-0.21-armeabi-v7a.apk"
+        "sha256": "1049a9163abe7bffb0ad7abdaec27d56e597072eed9345f3e4088b9300423bc1",
+        "url": "https://github.com/ali-taj/NovixVPN/releases/download/android-v0.22/NovixVPN-0.22-armeabi-v7a.apk"
       },
       {
-        "file": "NovixVPN-0.21.apk",
+        "file": "NovixVPN-0.22.apk",
         "size": 150276869,
-        "sha256": "2f430a4b23513558ea2da2c1509b9c7fc7f83e3150a010f95fc13adeabe31732",
-        "url": "https://github.com/ali-taj/NovixVPN/releases/download/android-v0.21/NovixVPN-0.21.apk"
+        "sha256": "520990fb28c58500399a95098c02771e0399019e4d0ebdafc29f9376d7906858",
+        "url": "https://github.com/ali-taj/NovixVPN/releases/download/android-v0.22/NovixVPN-0.22.apk"
       }
     ]
   },
   "windows": {
-    "version": "0.14",
-    "version_code": 14,
-    "tag": "windows-v0.14",
-    "notes": "افزودن کانال تلگرام و حالت کانفیگ رایگان با بروزرسانی ساعتی و انتخاب خودکار مسیر",
+    "version": "0.15",
+    "version_code": 15,
+    "tag": "windows-v0.15",
+    "notes": "نمایش درست تعداد دستگاه نامحدود برای پلن‌های حجمی بدون انقضا",
     "downloads": [
       {
-        "file": "NovixVPN-Setup-0.14.exe",
+        "file": "NovixVPN-Setup-0.15.exe",
         "size": 271339063,
-        "sha256": "be3383d39d14c6fdcda54369f33332f5ee2c8979df445863e01953cc9907233d",
-        "url": "https://github.com/ali-taj/NovixVPN/releases/download/windows-v0.14/NovixVPN-Setup-0.14.exe"
+        "sha256": "4404b1391a665ed904ae3bafbef339303c9eff516417502f66432f0d35a7b800",
+        "url": "https://github.com/ali-taj/NovixVPN/releases/download/windows-v0.15/NovixVPN-Setup-0.15.exe"
       }
     ]
   }
