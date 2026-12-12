@@ -26,16 +26,16 @@
     ]
   },
   "windows": {
-    "version": "0.15",
-    "version_code": 15,
-    "tag": "windows-v0.15",
-    "notes": "نمایش درست تعداد دستگاه نامحدود برای پلن‌های حجمی بدون انقضا",
+    "version": "0.16",
+    "version_code": 16,
+    "tag": "windows-v0.16",
+    "notes": "اتصال خودکار با IPv4 در صورت خطای تنظیم IPv6 آداپتور نویکس در ویندوز",
     "downloads": [
       {
-        "file": "NovixVPN-Setup-0.15.exe",
-        "size": 271339063,
-        "sha256": "4404b1391a665ed904ae3bafbef339303c9eff516417502f66432f0d35a7b800",
-        "url": "https://github.com/ali-taj/NovixVPN/releases/download/windows-v0.15/NovixVPN-Setup-0.15.exe"
+        "file": "NovixVPN-Setup-0.16.exe",
+        "size": 271343159,
+        "sha256": "e1bde4f98ce3fdf1a4f4d1df29f9add015af4827d51ecda5bfa8f0855a68bef6",
+        "url": "https://github.com/ali-taj/NovixVPN/releases/download/windows-v0.16/NovixVPN-Setup-0.16.exe"
       }
     ]
   }

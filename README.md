@@ -11,7 +11,7 @@
 | اندروید — بیشتر گوشی‌های جدید | 0.22 | [دانلود ARM64](https://github.com/ali-taj/NovixVPN/releases/download/android-v0.22/NovixVPN-0.22-arm64-v8a.apk) |
 | اندروید — گوشی‌های ۳۲ بیتی | 0.22 | [دانلود ARM32](https://github.com/ali-taj/NovixVPN/releases/download/android-v0.22/NovixVPN-0.22-armeabi-v7a.apk) |
 | اندروید — نسخهٔ جامع | 0.22 | [دانلود Universal](https://github.com/ali-taj/NovixVPN/releases/download/android-v0.22/NovixVPN-0.22.apk) |
-| ویندوز ۱۰ و ۱۱ — ۶۴ بیتی | 0.15 | [دانلود نصب‌کننده](https://github.com/ali-taj/NovixVPN/releases/download/windows-v0.15/NovixVPN-Setup-0.15.exe) |
+| ویندوز ۱۰ و ۱۱ — ۶۴ بیتی | 0.16 | [دانلود نصب‌کننده](https://github.com/ali-taj/NovixVPN/releases/download/windows-v0.16/NovixVPN-Setup-0.16.exe) |
 
 اگر معماری گوشی را نمی‌دانید، نسخهٔ جامع را دریافت کنید. نسخهٔ ARM64 برای بیشتر گوشی‌های جدید کم‌حجم‌تر است.
 
